@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+* {
+    font-family: Helvetica;
+}
+
+:root {
+    /* BASIC */
+    --background: #0a0f1e;
+    --foreground: #ffffff;
+
+    /* COMPONENTS */
+    --block-bg: #0c283a;
+
+    /* ATTRIBUTES */
+    --attribute-bg: #0c273a;
+    --attribute-bg-light: #1f394a;
+    --attribute-number: #d3f377;
+
+    /* COLORS */
+    --purple: #6f0fd7;
+
+    /* OTHER */
+    --star-color: #eab836;
+
+    /* SQUAD */
+    --goalkeeper: transparent; /* ??? */
+    --defender: #0a3e40;
+    --defensive-midfielder: #0d3d2e;
+    --midfielder: #0c2243;
+    --attacking-midfielder: #2f1145;
+    --attacker: #45133c;
+    --substitute: #262835;
+
+    /* OLD GLOBALS */
+    --pink: #9F7CEF;
+    --purple: #E264FA;
+
+    --bg: #0A0F1E;
+
+    --block: #1B1D31;
+}

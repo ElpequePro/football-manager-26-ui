@@ -1,0 +1,80 @@
+[
+    {
+        "team": "Liverpool",
+        "pid": 20,
+        "points": 40,
+        "position": "up"
+    },
+    {
+        "team": "Man City",
+        "pid": 20,
+        "points": 38,
+        "position": "down"
+    },
+    {
+        "team": "Chelsea",
+        "pid": 18,
+        "points": 33,
+        "position": "equal"
+    },
+    {
+        "team": "Tottenham",
+        "pid": 20,
+        "points": 29,
+        "position": "equal"
+    },
+    {
+        "team": "Brighton",
+        "pid": 20,
+        "points": 26,
+        "position": "up"
+    },
+    {
+        "team": "Forest",
+        "pid": 20,
+        "points": 26,
+        "position": "down"
+    },
+    {
+        "team": "Crystal Palace",
+        "pid": 19,
+        "points": 26,
+        "position": "equal"
+    },
+    {
+        "team": "Man United",
+        "pid": 20,
+        "points": 25,
+        "position": "equal"
+    },
+    {
+        "team": "Brentford",
+        "pid": 20,
+        "points": 23,
+        "position": "equal"
+    },
+    {
+        "team": "Everton",
+        "pid": 19,
+        "points": 22,
+        "position": "equal"
+    },
+    {
+        "team": "Wolves",
+        "pid": 18,
+        "points": 21,
+        "position": "equal"
+    },
+    {
+        "team": "Leeds",
+        "pid": 20,
+        "points": 20,
+        "position": "equal"
+    },
+    {
+        "team": "West Ham",
+        "pid": 20,
+        "points": 20,
+        "position": "equal"
+    }
+]

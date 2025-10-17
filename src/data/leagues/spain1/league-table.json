@@ -1,0 +1,80 @@
+[
+    {
+        "team": "Real Madrid",
+        "pid": 20,
+        "points": 40,
+        "position": "equal"
+    },
+    {
+        "team": "FC Barcelona",
+        "pid": 20,
+        "points": 38,
+        "position": "equal"
+    },
+    {
+        "team": "Atlético Madrid",
+        "pid": 18,
+        "points": 33,
+        "position": "equal"
+    },
+    {
+        "team": "Athletic Club",
+        "pid": 20,
+        "points": 29,
+        "position": "up"
+    },
+    {
+        "team": "Elche",
+        "pid": 20,
+        "points": 26,
+        "position": "down"
+    },
+    {
+        "team": "Real Betis",
+        "pid": 20,
+        "points": 26,
+        "position": "down"
+    },
+    {
+        "team": "Sevilla",
+        "pid": 19,
+        "points": 26,
+        "position": "equal"
+    },
+    {
+        "team": "Villarreal",
+        "pid": 20,
+        "points": 25,
+        "position": "equal"
+    },
+    {
+        "team": "Celta Vigo",
+        "pid": 20,
+        "points": 23,
+        "position": "equal"
+    },
+    {
+        "team": "Rayo Vallecano",
+        "pid": 19,
+        "points": 22,
+        "position": "equal"
+    },
+    {
+        "team": "Real Sociedad",
+        "pid": 18,
+        "points": 21,
+        "position": "equal"
+    },
+    {
+        "team": "Valencia",
+        "pid": 20,
+        "points": 20,
+        "position": "equal"
+    },
+    {
+        "team": "Getafe",
+        "pid": 20,
+        "points": 20,
+        "position": "equal"
+    }
+]

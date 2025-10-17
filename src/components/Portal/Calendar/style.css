@@ -1,0 +1,28 @@
+.calendar-table {
+    border-collapse: separate;
+    border-spacing: 4px;
+
+    th {
+        background-color: #777;
+        padding: 8px;
+        width: calc(100% / 7);
+        text-align: center;
+    }
+
+    td {
+        background-color: #555;
+        padding: 12px;
+        width: calc(100% / 7);
+        height: 120px;
+        vertical-align: top;
+        border-radius: 4px;
+
+        &.other-month {
+            background-color: #333;
+        }
+
+        &:hover {
+            filter: brightness(1.2);
+        }
+    }
+}
